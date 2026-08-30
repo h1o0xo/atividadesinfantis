@@ -416,13 +416,49 @@
         </div>
 
         <!-- EXACT KIWIFY 1-CLICK UPSELL SNIPPET -->
-        <div class="mt-6">
-          <div id="kiwify-upsell-AIJHSSa" data-upsell-url="" data-downsell-url="" style="--kiwify-upsell-accept-bg:#27AF60;--kiwify-upsell-accept-color:#FFFFFF">
-            <button id="kiwify-upsell-trigger-AIJHSSa">Sim, Quero as Atividades</button>
-            <div id="kiwify-upsell-cancel-trigger-AIJHSSa">Recuso essa oportunidade</div>
-          </div>
-          <script src="https://snippets.kiwify.com/upsell-v2/upsell.min.js"></script>
-        </div>
+        
+ <div>
+ <meta charset="UTF-8">
+   <cakto-upsell-buttons>
+      <cakto-upsell-accept
+        bg-color="#0f7865"
+        text-color="#ffffff"
+        upsell-accept-url="members_area"
+        offer-id="37hi4ni"
+        app-base-url="https://app.cakto.com.br"
+        offer-type="upsell"
+        upsell-reject-url="members_area"   
+      >
+        Sim, quero as +5000 atividades!
+      </cakto-upsell-accept>
+      <cakto-upsell-reject
+        upsell-reject-url="members_area"       
+      >
+        Não, quero perder essa oportunidade
+      </cakto-upsell-reject>
+    </cakto-upsell-buttons>  
+    
+
+     <!-- Descomente o código abaixo para estilzar o css dos botões -->
+      <!-- <style>
+          /* Botão de aceitar upsell */
+          cakto-upsell-accept::part(button) {
+              background-color: red;
+              color: white;
+              /* Ajuste do tamanho do botão 
+              Descomente o código abaixo para definir um tamanho customizado para o botão */
+              /* width: 100vw; */
+          }
+
+          /* Botão de rejeitar upsell */
+          cakto-upsell-reject::part(button) {
+              background-color: blue;
+              color: white;
+          }
+      </style> -->
+
+  <script type="text/javascript" src="https://caktoscripts.nyc3.cdn.digitaloceanspaces.com/upsell.js"></script>
+ </div>
 
         <!-- Security Seals -->
         <div class="mt-6 flex flex-wrap justify-center gap-4 text-xs font-bold text-slate-500 pt-4 border-t border-slate-100">
